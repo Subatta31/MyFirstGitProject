@@ -1,4 +1,4 @@
-a=int(input("enter first number : "))
-b=int(input("enter second number : "))
-c=a+b
-print("Addition is ........: ",c)
+x=int(input("enter first number : "))
+y=int(input("enter second number : "))
+z=x+y
+print("Addition is ........: ",z)
