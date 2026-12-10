@@ -1,3 +1,3 @@
-r=int(input("enter radius : "))
-area=3.14*r*r
+s=int(input("enter radius : "))
+area=3.14*s*s
 print("area of the circle : ",area)
